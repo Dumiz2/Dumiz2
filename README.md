@@ -1,16 +1,19 @@
-## Hi there 👋
+# Dumisani Mthalane
 
-<!--
-**Dumiz2/Dumiz2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Freelance developer — Python automation and clean, hand-built websites.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Sales CSV Cleaner** — Python script that turns a messy POS export into an analysis-ready CSV: deduplication, date standardisation, review flags, refund labelling.
+[sales-csv-cleaner](https://github.com/Dumiz2/sales-csv-cleaner)
+
+**Mthalane Medical Centre** — a responsive single-page clinic website, built with plain HTML, CSS, and JavaScript.
+[Live site](https://dumiz2.github.io/mthalane-medical-centre/) · [Code](https://github.com/Dumiz2/mthalane-medical-centre)
+
+## Demo
+
+60-second walkthrough of both projects: https://youtu.be/f1gABskfWjU
+
+## Contact
+
+- GitHub: [Dumiz2](https://github.com/Dumiz2)
